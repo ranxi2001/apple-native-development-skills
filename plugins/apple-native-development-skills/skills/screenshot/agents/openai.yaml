@@ -1,0 +1,7 @@
+# Modified 2026-08-25 for project-neutral plugin metadata and routing.
+interface:
+  display_name: "Screenshot Capture"
+  short_description: "Capture desktop, app, window, or region screenshots"
+  icon_small: "./assets/screenshot-small.svg"
+  icon_large: "./assets/screenshot.png"
+  default_prompt: "Use $screenshot to capture the right target, area, and output path for this task."

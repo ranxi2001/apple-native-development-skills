@@ -1,0 +1,60 @@
+# Changelog
+
+This file was modified on 2026-08-25 to record this distribution's changes.
+
+All notable changes to the `screenshot` skill are documented here.
+
+## [2026-08-25] - Project-Neutral Distribution
+
+### Changed
+
+- Removed the project-specific Debug self-capture workflow and paths.
+- Removed links to skills that are not distributed with this package.
+- Clarified that the bundled Python helper can run from any working directory.
+
+## [2026-08-14] - Catalog Freshness And Source Sync
+
+### Added
+
+- Refreshed the catalog metadata and retained-client portability baseline.
+
+### Changed
+
+- Updated the catalog metadata and last-updated state for the 2026-08-14 maintenance pass.
+- Kept the retained-client portability, MCP fallback, Anti-Patterns, and Verification Protocol sections aligned.
+
+### Fixed
+
+- Preserved explicit no-MCP fallbacks and the catalog's safety, approval, and source-boundary guidance.
+
+## [2026-07-29] - Version 2.0 Client Support Reset
+
+### Added
+
+- Added the current GitHub Copilot, Claude Code, and Codex portability baseline.
+
+### Changed
+
+- **BREAKING:** Removed Gemini CLI and Antigravity as supported clients.
+- Refreshed catalog metadata and last-updated state for the 2026-07-29 maintenance pass.
+- Kept the retained-client portability, MCP fallback, Anti-Patterns, and Verification Protocol sections aligned.
+
+### Fixed
+
+- Prevented catalog modernization from reintroducing removed Gemini or Antigravity guidance.
+
+## [2026-07-11] - Child-Path Import And Version 1.3 Normalization
+
+### Added
+
+- Promoted this skill from a verified child or nested skill path into the parent catalog.
+
+### Changed
+
+- Refreshed catalog metadata and last-updated state for the 2026-07-11 maintenance pass.
+- Kept the cross-client, MCP fallback, Anti-Patterns, and Verification Protocol sections aligned.
+- Reclassified historical `Tested` or `Verified` changelog headings under the allowed changelog vocabulary without dropping their evidence.
+
+### Fixed
+
+- Closed validator and documentation drift so the enforced schema matches the documented skill baseline.

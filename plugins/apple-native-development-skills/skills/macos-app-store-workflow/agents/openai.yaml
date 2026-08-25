@@ -1,0 +1,4 @@
+interface:
+  display_name: "macOS App Store Workflow"
+  short_description: "Coordinate native macOS development and App Store release"
+  default_prompt: "Use $macos-app-store-workflow to move this native macOS app through its next safe development or App Store release gate with concrete evidence."

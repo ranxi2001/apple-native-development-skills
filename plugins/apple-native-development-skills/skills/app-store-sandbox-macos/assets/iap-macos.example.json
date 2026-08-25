@@ -1,0 +1,42 @@
+{
+  "app_name": "ExampleApp",
+  "app_store_id": "1234567890",
+  "architecture": "arm64",
+  "build": "42",
+  "bundle_id": "com.example.exampleapp",
+  "configuration": "Release",
+  "destination": "platform=macOS,arch=arm64",
+  "export_root": "/Users/Shared",
+  "local_test_bundle_id": "com.example.exampleapp.storekit-gate1",
+  "local_test_selector": "ExampleAppTests/StoreKitIntegrationTests",
+  "minimum_local_tests": 3,
+  "product_id": "com.example.exampleapp.pro.unlock",
+  "product_type": "non-consumable",
+  "project": "ExampleApp.xcodeproj",
+  "required_local_tests": [
+    "configuredProductLoads()",
+    "nonConsumablePurchaseGrantsVerifiedXcodeEntitlement()",
+    "refundRemovesEntitlementAfterRefresh()"
+  ],
+  "scheme": "ExampleApp",
+  "source_paths": [
+    "Sources/ExampleApp",
+    "Tests/ExampleAppTests",
+    "StoreKit/Products.storekit",
+    "ExampleApp.xcodeproj/project.pbxproj",
+    "ExampleApp.xcodeproj/xcshareddata/xcschemes/ExampleApp.xcscheme"
+  ],
+  "storekit_configuration": "StoreKit/Products.storekit",
+  "team_id": "ABCDE12345",
+  "testflight_app": "/Applications/ExampleApp.app",
+  "testflight_sqlite_corroboration": false,
+  "timeouts": {
+    "build": 600,
+    "capture": 120,
+    "gate1": 300,
+    "launch": 15,
+    "log_shutdown": 5,
+    "terminate": 5
+  },
+  "version": "1.0"
+}

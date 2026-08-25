@@ -1,0 +1,20 @@
+{
+  "name": "apple-native-development",
+  "interface": {
+    "displayName": "Apple Native Development"
+  },
+  "plugins": [
+    {
+      "name": "apple-native-development-skills",
+      "source": {
+        "source": "local",
+        "path": "./plugins/apple-native-development-skills"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.build/
+DerivedData/
+*.xcresult
+*.trace
+*.receipt
+evidence-*.json
+evidence-*.ndjson
+attempt-*.json
+completion-*.json
+checksums-*.json
+dist/

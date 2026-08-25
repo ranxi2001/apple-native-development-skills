@@ -1,0 +1,40 @@
+{
+  "name": "apple-native-development-skills",
+  "version": "0.1.0",
+  "description": "Reusable skills for Swift, SwiftUI, native macOS development, StoreKit, and App Store delivery.",
+  "author": {
+    "name": "Xi Ran",
+    "url": "https://github.com/ranxi2001"
+  },
+  "homepage": "https://github.com/ranxi2001/apple-native-development-skills",
+  "repository": "https://github.com/ranxi2001/apple-native-development-skills",
+  "license": "MIT",
+  "keywords": [
+    "apple",
+    "swift",
+    "swiftui",
+    "macos",
+    "storekit",
+    "app-store",
+    "codex-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Apple Native Development Skills",
+    "shortDescription": "Build, test, sign, and ship native Apple apps",
+    "longDescription": "A focused collection of reusable skills for Swift concurrency, SwiftUI, native macOS engineering, code signing, Xcode test diagnosis, screenshots, StoreKit sandbox testing, and Mac App Store delivery.",
+    "developerName": "Xi Ran",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write",
+      "Local automation"
+    ],
+    "websiteURL": "https://github.com/ranxi2001/apple-native-development-skills",
+    "defaultPrompt": [
+      "Diagnose this native Apple project and choose the right skill.",
+      "Review this SwiftUI or Swift concurrency change.",
+      "Move this macOS app through its next release gate."
+    ]
+  }
+}

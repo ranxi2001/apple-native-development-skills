@@ -1,0 +1,58 @@
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Validate plugin, skills, provenance, and public release safety
+        run: python3 scripts/validate_repo.py
+      - name: Compile Python helpers
+        run: python3 scripts/check_python_syntax.py
+      - name: Parse shell helpers
+        run: find plugins -name '*.sh' -print0 | xargs -0 -n1 bash -n
+      - name: Test screenshot helper
+        run: python3 scripts/test_screenshot.py
+
+  macos-runtime:
+    runs-on: macos-15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Validate repository
+        run: python3 scripts/validate_repo.py
+      - name: Run generic IAP classifier selftest
+        run: >-
+          python3
+          plugins/apple-native-development-skills/skills/app-store-sandbox-macos/scripts/iap_macos.py
+          --root tests/fixtures/iap-project
+          selftest
+      - name: Parse macOS helper scripts
+        run: find plugins -name '*.sh' -print0 | xargs -0 -n1 bash -n
+
+  windows-runtime:
+    runs-on: windows-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+      - name: Test screenshot Python helper
+        run: python scripts/test_screenshot.py
+      - name: Smoke-test screenshot PowerShell helper
+        shell: pwsh
+        run: |
+          $env:CODEX_SCREENSHOT_TEST_MODE = "1"
+          $output = Join-Path $env:RUNNER_TEMP "screenshot-smoke.png"
+          & "plugins/apple-native-development-skills/skills/screenshot/scripts/take_screenshot.ps1" -Path $output -Region "0,0,16,16"
+          if (-not (Test-Path $output)) { throw "Screenshot helper produced no output" }
+          if ((Get-Item $output).Length -le 0) { throw "Screenshot output is empty" }

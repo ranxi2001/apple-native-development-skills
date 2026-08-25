@@ -1,0 +1,4 @@
+interface:
+  display_name: "macOS IAP Sandbox"
+  short_description: "Verify macOS non-consumable IAP across four gates"
+  default_prompt: "Use $app-store-sandbox-macos to run the next evidence-gated macOS IAP test."

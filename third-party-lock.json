@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "components": [
+    {
+      "name": "macos-signing-inspector",
+      "source": "https://github.com/Xopoko/build-swift-apps",
+      "commit": "853c4c9855698788aa4064ca6e4f928b0566d2ca",
+      "license": "MIT",
+      "treeSHA256": "9880f32d4190ec806abdd07b28c4162948f6ce93c9a50040384acdeb3b90253f"
+    },
+    {
+      "name": "macos-test-diagnoser",
+      "source": "https://github.com/Xopoko/build-swift-apps",
+      "commit": "853c4c9855698788aa4064ca6e4f928b0566d2ca",
+      "license": "MIT",
+      "treeSHA256": "2de5d3ba22cf4bd4cabeac10202c223ae98ae94cff6335402964344c167dcd13"
+    },
+    {
+      "name": "screenshot",
+      "source": "https://github.com/PracticalSwan/agent-skills",
+      "commit": "54787cf42fde4dd10e278fd68c75eed91e5e8240",
+      "license": "Apache-2.0",
+      "treeSHA256": "f842058c15114a7304abbf8f878ed6271877fa82991f705b355e47ca81508015"
+    },
+    {
+      "name": "swift-concurrency",
+      "source": "https://github.com/AvdLee/Swift-Concurrency-Agent-Skill",
+      "commit": "45fa49e4e0b2af4d43b1cb458903f8030ac993bd",
+      "license": "MIT",
+      "treeSHA256": "81e816ca437e4331584088de2ebd9f58bfd7d6a96940c4efedb68faaa8cd03f8"
+    },
+    {
+      "name": "swiftui-expert-skill",
+      "source": "https://github.com/AvdLee/SwiftUI-Agent-Skill",
+      "commit": "4c6a97d15aa5e023538c3cb06b5192f241dd451d",
+      "license": "MIT",
+      "treeSHA256": "9a1570f250cc829447e74d2e39e36518708b480107b9b8a50db877931588ef58"
+    }
+  ]
+}
